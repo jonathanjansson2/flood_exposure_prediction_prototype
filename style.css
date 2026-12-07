@@ -15,6 +15,7 @@ html, body {
 }
 
 #introPage {
+    color: white;
     text-align: center;
     margin-top: 50px;
 }
@@ -29,6 +30,7 @@ html, body {
 }
 
 #checkboxContainer {
+    color: white;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -55,7 +57,6 @@ html, body {
     align-items: center;
     width: 100%;
 }
-
 
 
 #mapLocation img {
@@ -159,3 +160,22 @@ html, body {
     cursor: pointer;
 }
 
+#thankYouHeader{
+    color: blue;
+    text-align: center;
+}
+
+#thankYouPage {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+#returnButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

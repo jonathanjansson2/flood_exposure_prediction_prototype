@@ -251,7 +251,7 @@ const mapScenarios = [
 
 
 
-let currentMapScenario = 0; //I dont know why i dont have it as 1 here, should not matter but will try later, its just index
+let currentMapScenario = 0; //I dont know why i dont have it as 1 here, should not matter but will try later, its just index --IT MATTERS IT SKIPS FIRST 0 INDEX IF NOT 0 HERE
 
 function updateMapScenario() {
     const scenario = mapScenarios[currentMapScenario];
@@ -277,7 +277,11 @@ function nextMapScenario() {
     }
 }
 
-updateMapScenario();
+if(document.getElementById("mapLocation")) {
+    randomizeMapScenarios(mapScenarios); // Randomize the order of the map scenarios
+    updateMapScenario();
+} //Need to do if here because the mapLocation is only on the main.html page, not on the index.html page, so this code will throw an error if it runs on index.html.
+
 
 
 async function submitPrediction() {
@@ -337,8 +341,7 @@ window.submitPrediction = submitPrediction;
 
 
 
-
-/*function randomizeMapScenarios(array) {
+function randomizeMapScenarios(array) {
     let currentIndex = array.length;
 
     while (currentIndex !== 0) {
@@ -347,9 +350,8 @@ window.submitPrediction = submitPrediction;
         [array[currentIndex], array[randomIndex]] = 
         [array[randomIndex], array[currentIndex]];
 
-        //This if for a integer array, but should work for an array of objects but might need to be adjusted...
     }
-}*/
+}
 
 
 
