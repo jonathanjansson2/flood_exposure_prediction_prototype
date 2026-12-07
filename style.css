@@ -1,0 +1,120 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: grey;
+}
+
+#title_header {
+    color: blue;
+    text-align: center;
+}
+
+#mapWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+#mapLocation {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#LegendImage {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+
+#CurrentBuilding {
+    color: blue;
+    text-align: center;
+}
+
+#BooleanPrediction{
+    color: blue;
+}
+
+#floodPredictionButtons{
+    text-align: center;
+}
+
+#ConfidencePart{
+    text-align: center;
+}
+
+#ConfidenceText{
+    color: blue;
+}
+
+#confidenceSlider{
+    color: blue;
+}
+
+#surveySection{
+    display: flex;
+    justify-content: center;
+    gap: 12%;
+}
+
+#confidenceSliderContainer{
+    display: flex;
+    align-items: center;
+}
+
+#CommentSection{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20%;
+    margin-top: 30px;
+    transform: translateX(-60px);
+
+}
+
+
+#CommentText{
+    text-align: center;
+    color: blue;
+    transform: translateX(-5%);
+}
+
+#CommentBox{
+    width: 300px;
+    height: 100px;
+    resize: none;
+    transform: translateX(-5%);
+    
+
+}
+
+#SubmitSection{
+    text-align: center;
+    margin-top: 30px;
+    transform: translateX(-20px);
+}
+
+#SubmitText{
+    color: blue;
+}
+
+#SubmitButtonContainer{
+    display: flex;
+    align-items: center;
+    transform: translateX(10px);
+}
+
+#SubmitButton{
+    margin-left: 10px;
+    padding: 5px 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
