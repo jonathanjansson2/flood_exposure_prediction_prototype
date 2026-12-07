@@ -28,7 +28,7 @@ if (sbmtBtn) { //Need to do if here because the startButton is only on the index
 
         const isChecked = document.getElementById("consentCheckbox").checked;
         if (!isChecked) {
-            alert("Please check the consent checkbox before submitting.");
+            alert("Please check the consent checkbox before continuing.");
         return; // Stop further execution if the checkbox is not checked
     }
 
@@ -36,7 +36,7 @@ if (sbmtBtn) { //Need to do if here because the startButton is only on the index
     window.location.href = "main.html"; // Redirect to the main page
 
     });
-}
+} 
 
 
 const mapScenarios = [
@@ -273,7 +273,9 @@ function nextMapScenario() {
     } else {
         alert("You have reached the last map scenario. Thank you for participating in the study!");
         document.getElementById("SubmitButton").disabled = true;
-        //Here maybe add another page that says like Thank You for participating in the study! or something like that.
+
+        window.location.href = "thanks.html"; // Redirect to the thank you page
+
     }
 }
 
