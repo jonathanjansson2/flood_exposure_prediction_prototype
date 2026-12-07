@@ -7,11 +7,15 @@ html, body {
 #title_header {
     color: blue;
     text-align: center;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+
 }
 
 #introHeader {
     color: blue;
     text-align: center;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+
 }
 
 #introPage {
@@ -163,6 +167,8 @@ html, body {
 #thankYouHeader{
     color: blue;
     text-align: center;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+
 }
 
 #thankYouPage {
@@ -178,4 +184,10 @@ html, body {
     color: white;
     border: none;
     cursor: pointer;
+}
+
+#questionnaireContainer {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
 }

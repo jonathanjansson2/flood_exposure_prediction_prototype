@@ -252,6 +252,7 @@ const mapScenarios = [
 
 
 let currentMapScenario = 0; //I dont know why i dont have it as 1 here, should not matter but will try later, its just index --IT MATTERS IT SKIPS FIRST 0 INDEX IF NOT 0 HERE
+let scenarioStartTime = 0; // Variable to track the time spent on each scenario
 
 function updateMapScenario() {
     const scenario = mapScenarios[currentMapScenario];
@@ -264,6 +265,7 @@ function updateMapScenario() {
 
     document.getElementById("CurrentBuilding").textContent = `Building ${currentMapScenario + 1} of ${mapScenarios.length}`;
 
+    scenarioStartTime = Date.now(); // Record the start time for the current scenario
 }
 
 function nextMapScenario() {
@@ -307,6 +309,9 @@ async function submitPrediction() {
     }
 
 
+    const timeSpentSeconds = (Date.now() - scenarioStartTime) / 1000; // Calculate the time spent on the current scenario
+
+
     const scenario = mapScenarios[currentMapScenario];
     
 
@@ -318,7 +323,8 @@ async function submitPrediction() {
                 condition: scenario.condition,
                 prediction: predictionInput.value,
                 confidence: Number(confidenceInput),
-                comments: commentsInput
+                comments: commentsInput,
+                timeSpentSeconds: timeSpentSeconds
             })
         }, { merge: true });
     } catch (error) {
