@@ -9,13 +9,43 @@ html, body {
     text-align: center;
 }
 
+#introHeader {
+    color: blue;
+    text-align: center;
+}
+
+#introPage {
+    text-align: center;
+    margin-top: 50px;
+}
+
+#startButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#checkboxContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
 #mapWrapper {
     display: flex;
     justify-content: center;
     align-items: flex-start;
     gap: 10px;
-    width: fit-content;
+    width: 100%;
+    max-width: 1200px;
     margin: 0 auto;
+    box-sizing: border-box;
+    transform: translateX(5%);
 }
 
 #mapLocation {
@@ -23,7 +53,18 @@ html, body {
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 100%;
 }
+
+
+
+#mapLocation img {
+    max-width: 1200px;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 
 #LegendImage {
     width: 120px;

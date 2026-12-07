@@ -20,6 +20,25 @@ const db = firestore.getFirestore(app);
 const userDocRef = firestore.doc(firestore.collection(db, "participants"));
 
 
+const sbmtBtn = document.getElementById("startButton");
+
+if (sbmtBtn) { //Need to do if here because the startButton is only on the index.html page, not on the main.html page, so this code will throw an error if it runs on main.html.
+    sbmtBtn.addEventListener("click", (event) => {
+        event.preventDefault(); // Prevent the default form submission behavior
+
+        const isChecked = document.getElementById("consentCheckbox").checked;
+        if (!isChecked) {
+            alert("Please check the consent checkbox before submitting.");
+        return; // Stop further execution if the checkbox is not checked
+    }
+
+    sessionStorage.setItem("hasConsented", "true"); // Store the consent status in session storage
+    window.location.href = "main.html"; // Redirect to the main page
+
+    });
+}
+
+
 const mapScenarios = [
     // Building 1
     {
@@ -254,6 +273,7 @@ function nextMapScenario() {
     } else {
         alert("You have reached the last map scenario. Thank you for participating in the study!");
         document.getElementById("SubmitButton").disabled = true;
+        //Here maybe add another page that says like Thank You for participating in the study! or something like that.
     }
 }
 

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="style.css" rel="stylesheet" type="text/css">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <title>Flood Prediction Prototype</title>
+
+</head>
+
+<body>
+
+
+    <h1 id="title_header">Flood Prediction Prototype</h1>
+
+
+
+    <div id="mapWrapper">
+        <div id="mapLocation">
+
+            <!-- this is were map elements should be placed and updated -->
+            
+
+        </div>
+
+        <div id="LegendImage">
+
+        <img src="images/Legend_description_new.png" alt="Legend description"></a>
+
+        </div>
+    </div>
+
+
+    <h2 id="CurrentBuilding">Scenario 1 of 24</h2> <!--1 should be replaced as you progress Or rather incremented-->
+
+    <div id="surveySection">
+
+        <div id="floodPredictionButtons">
+            <p id="BooleanPrediction">Do you think the current building will flood?</p>
+
+            <input type="radio" id="yes" name="floodPrediction" value="yes">
+            <label for="yes">Yes</label>
+
+            <input type="radio" id="no" name="floodPrediction" value="no">
+        <label for="no">No</label>
+
+        </div>
+
+        <div id="ConfidencePart">
+            <p id="ConfidenceText">How confident are you in your prediction?</p>
+
+            <div id="confidenceSliderContainer">
+                <span>Least confident (1)</span>
+
+                <input type="range" id="confidenceSlider" name="confidence" min="1" max="5" value="3">
+
+                <span>Most confident (5)</span>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="CommentSection">
+
+        <div id="CommentBoxContainer">
+        <p id="CommentText">Give a comment why you answered as you did:</p>
+        
+        <textarea id="CommentBox" name="comment" rows="4" cols="50"></textarea>
+
+        </div>
+
+        <div id="SubmitSection">
+            <p id="SubmitText">Click to submit</p>
+
+            <div id="SubmitButtonContainer">
+                <button id="SubmitButton" onclick="submitPrediction()">Submit</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+<script type="module" src="script.js?v=2"></script>
+
+
+
+</body>
+
+</html>
