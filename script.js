@@ -25,33 +25,33 @@ const mapScenarios = [
     {
         building: 1,
         condition: "ortho",
-        href: "images/Building1_ortho.png",
-        src: "images/Building1_ortho.png",
-        alt: "Building1 ortho",
+        href: "images/building1_ortho.png",
+        src: "images/building1_ortho.png",
+        alt: "Building 1 ortho",
         rel: "preload"
     },
     {
         building: 1,
         condition: "ortho_hill",
-        href: "images/Building1_ortho_hill.png",
-        src: "images/Building1_ortho_hill.png",
-        alt: "Building1 ortho hill",
+        href: "images/building1_ortho_hill.png",
+        src: "images/building1_ortho_hill.png",
+        alt: "Building 1 ortho hill",
         rel: "preload"
     },
     {
         building: 1,
-        condition: "topo",
-        href: "images/Building1_topo.png",
-        src: "images/Building1_topo.png",
-        alt: "Building1 topo",
+        condition: "streets",
+        href: "images/building1_streets.png",
+        src: "images/building1_streets.png",
+        alt: "Building 1 streets",
         rel: "preload"
     },
     {
         building: 1,
-        condition: "topo_hill",
-        href: "images/Building1_topo_hill.png",
-        src: "images/Building1_topo_hill.png",
-        alt: "Building1 topo hill",
+        condition: "streets_hill",
+        href: "images/building1_streets_hill.png",
+        src: "images/building1_streets_hill.png",
+        alt: "Building 1 streets hill",
         rel: "preload"
     },
 
@@ -59,33 +59,33 @@ const mapScenarios = [
     {
         building: 2,
         condition: "ortho",
-        href: "images/Building2_ortho.png",
-        src: "images/Building2_ortho.png",
-        alt: "Building2 ortho",
+        href: "images/building2_ortho.png",
+        src: "images/building2_ortho.png",
+        alt: "Building 2 ortho",
         rel: "preload"
     },
     {
         building: 2,
         condition: "ortho_hill",
-        href: "images/Building2_ortho_hill.png",
-        src: "images/Building2_ortho_hill.png",
-        alt: "Building2 ortho hill",
+        href: "images/building2_ortho_hill.png",
+        src: "images/building2_ortho_hill.png",
+        alt: "Building 2 ortho hill",
         rel: "preload"
     },
     {
         building: 2,
-        condition: "topo",
-        href: "images/Building2_topo.png",
-        src: "images/Building2_topo.png",
-        alt: "Building2 topo",
+        condition: "streets",
+        href: "images/building2_streets.png",
+        src: "images/building2_streets.png",
+        alt: "Building 2 streets",
         rel: "preload"
     },
     {
         building: 2,
-        condition: "topo_hill",
-        href: "images/Building2_topo_hill.png",
-        src: "images/Building2_topo_hill.png",
-        alt: "Building2 topo hill",
+        condition: "streets_hill",
+        href: "images/building2_streets_hill.png",
+        src: "images/building2_streets_hill.png",
+        alt: "Building 2 streets hill",
         rel: "preload"
     },
 
@@ -93,33 +93,33 @@ const mapScenarios = [
     {
         building: 3,
         condition: "ortho",
-        href: "images/Building3_ortho.png",
-        src: "images/Building3_ortho.png",
-        alt: "Building3 ortho",
+        href: "images/building3_ortho.png",
+        src: "images/building3_ortho.png",
+        alt: "Building 3 ortho",
         rel: "preload"
     },
     {
         building: 3,
         condition: "ortho_hill",
-        href: "images/Building3_ortho_hill.png",
-        src: "images/Building3_ortho_hill.png",
-        alt: "Building3 ortho hill",
+        href: "images/building3_ortho_hill.png",
+        src: "images/building3_ortho_hill.png",
+        alt: "Building 3 ortho hill",
         rel: "preload"
     },
     {
         building: 3,
-        condition: "topo",
-        href: "images/Building3_topo.png",
-        src: "images/Building3_topo.png",
-        alt: "Building3 topo",
+        condition: "streets",
+        href: "images/building3_streets.png",
+        src: "images/building3_streets.png",
+        alt: "Building 3 streets",
         rel: "preload"
     },
     {
         building: 3,
-        condition: "topo_hill",
-        href: "images/Building3_topo_hill.png",
-        src: "images/Building3_topo_hill.png",
-        alt: "Building3 topo hill",
+        condition: "streets_hill",
+        href: "images/building3_streets_hill.png",
+        src: "images/building3_streets_hill.png",
+        alt: "Building 3 streets hill",
         rel: "preload"
     },
 
@@ -127,33 +127,33 @@ const mapScenarios = [
     {
         building: 4,
         condition: "ortho",
-        href: "images/Building4_ortho.png",
-        src: "images/Building4_ortho.png",
-        alt: "Building4 ortho",
+        href: "images/building4_ortho.png",
+        src: "images/building4_ortho.png",
+        alt: "Building 4 ortho",
         rel: "preload"
     },
     {
         building: 4,
         condition: "ortho_hill",
-        href: "images/Building4_ortho_hill.png",
-        src: "images/Building4_ortho_hill.png",
-        alt: "Building4 ortho hill",
+        href: "images/building4_ortho_hill.png",
+        src: "images/building4_ortho_hill.png",
+        alt: "Building 4 ortho hill",
         rel: "preload"
     },
     {
         building: 4,
-        condition: "topo",
-        href: "images/Building4_topo.png",
-        src: "images/Building4_topo.png",
-        alt: "Building4 topo",
+        condition: "streets",
+        href: "images/building4_streets.png",
+        src: "images/building4_streets.png",
+        alt: "Building 4 streets",
         rel: "preload"
     },
     {
         building: 4,
-        condition: "topo_hill",
-        href: "images/Building4_topo_hill.png",
-        src: "images/Building4_topo_hill.png",
-        alt: "Building4 topo hill",
+        condition: "streets_hill",
+        href: "images/building4_streets_hill.png",
+        src: "images/building4_streets_hill.png",
+        alt: "Building 4 streets hill",
         rel: "preload"
     },
 
@@ -161,33 +161,33 @@ const mapScenarios = [
     {
         building: 5,
         condition: "ortho",
-        href: "images/Building5_ortho.png",
-        src: "images/Building5_ortho.png",
-        alt: "Building5 ortho",
+        href: "images/building5_ortho.png",
+        src: "images/building5_ortho.png",
+        alt: "Building 5 ortho",
         rel: "preload"
     },
     {
         building: 5,
         condition: "ortho_hill",
-        href: "images/Building5_ortho_hill.png",
-        src: "images/Building5_ortho_hill.png",
-        alt: "Building5 ortho hill",
+        href: "images/building5_ortho_hill.png",
+        src: "images/building5_ortho_hill.png",
+        alt: "Building 5 ortho hill",
         rel: "preload"
     },
     {
         building: 5,
-        condition: "topo",
-        href: "images/Building5_topo.png",
-        src: "images/Building5_topo.png",
-        alt: "Building5 topo",
+        condition: "streets",
+        href: "images/building5_streets.png",
+        src: "images/building5_streets.png",
+        alt: "Building 5 streets",
         rel: "preload"
     },
     {
         building: 5,
-        condition: "topo_hill",
-        href: "images/Building5_topo_hill.png",
-        src: "images/Building5_topo_hill.png",
-        alt: "Building5 topo hill",
+        condition: "streets_hill",
+        href: "images/building5_streets_hill.png",
+        src: "images/building5_streets_hill.png",
+        alt: "Building 5 streets hill",
         rel: "preload"
     },
 
@@ -195,36 +195,37 @@ const mapScenarios = [
     {
         building: 6,
         condition: "ortho",
-        href: "images/Building6_ortho.png",
-        src: "images/Building6_ortho.png",
-        alt: "Building6 ortho",
+        href: "images/building6_ortho.png",
+        src: "images/building6_ortho.png",
+        alt: "Building 6 ortho",
         rel: "preload"
     },
     {
         building: 6,
         condition: "ortho_hill",
-        href: "images/Building6_ortho_hill.png",
-        src: "images/Building6_ortho_hill.png",
-        alt: "Building6 ortho hill",
+        href: "images/building6_ortho_hill.png",
+        src: "images/building6_ortho_hill.png",
+        alt: "Building 6 ortho hill",
         rel: "preload"
     },
     {
         building: 6,
-        condition: "topo",
-        href: "images/Building6_topo.png",
-        src: "images/Building6_topo.png",
-        alt: "Building6 topo",
+        condition: "streets",
+        href: "images/building6_streets.png",
+        src: "images/building6_streets.png",
+        alt: "Building 6 streets",
         rel: "preload"
     },
     {
         building: 6,
-        condition: "topo_hill",
-        href: "images/Building6_topo_hill.png",
-        src: "images/Building6_topo_hill.png",
-        alt: "Building6 topo hill",
+        condition: "streets_hill",
+        href: "images/building6_streets_hill.png",
+        src: "images/building6_streets_hill.png",
+        alt: "Building 6 streets hill",
         rel: "preload"
     }
 ];
+
 
 
 //Fisher-Yates shuffle to randomize the order of the map scenarios (Or some other algorithm)
