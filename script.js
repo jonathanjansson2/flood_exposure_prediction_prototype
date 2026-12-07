@@ -21,37 +21,36 @@ const userDocRef = firestore.doc(firestore.collection(db, "participants"));
 
 
 const mapScenarios = [
-
     // Building 1
     {
         building: 1,
         condition: "ortho",
-        href: "https://ibb.co/bhcjzb8",
-        src: "https://i.ibb.co/W9mNgVY/Building1-ortho.jpg",
+        href: "images/Building1_ortho.png",
+        src: "images/Building1_ortho.png",
         alt: "Building1 ortho",
         rel: "preload"
     },
     {
         building: 1,
         condition: "ortho_hill",
-        href: "https://ibb.co/SwMh4HNQ",
-        src: "https://i.ibb.co/yFZwcK0h/Building1-ortho-hill.jpg",
+        href: "images/Building1_ortho_hill.png",
+        src: "images/Building1_ortho_hill.png",
         alt: "Building1 ortho hill",
         rel: "preload"
     },
     {
         building: 1,
         condition: "topo",
-        href: "https://ibb.co/7NjJyNms",
-        src: "https://i.ibb.co/rfFGyfrD/Building1-topo.jpg",
+        href: "images/Building1_topo.png",
+        src: "images/Building1_topo.png",
         alt: "Building1 topo",
         rel: "preload"
     },
     {
         building: 1,
         condition: "topo_hill",
-        href: "https://ibb.co/7dyzHdYs",
-        src: "https://i.ibb.co/DHKbNHV0/Building1-topo-hill.jpg",
+        href: "images/Building1_topo_hill.png",
+        src: "images/Building1_topo_hill.png",
         alt: "Building1 topo hill",
         rel: "preload"
     },
@@ -60,32 +59,32 @@ const mapScenarios = [
     {
         building: 2,
         condition: "ortho",
-        href: "https://ibb.co/YBsJYFRR",
-        src: "https://i.ibb.co/7tmB8dYY/Building2-ortho.jpg",
+        href: "images/Building2_ortho.png",
+        src: "images/Building2_ortho.png",
         alt: "Building2 ortho",
         rel: "preload"
     },
     {
         building: 2,
         condition: "ortho_hill",
-        href: "https://ibb.co/VpkrcSrT",
-        src: "https://i.ibb.co/PzV3vh3g/Building2-ortho-hill.jpg",
+        href: "images/Building2_ortho_hill.png",
+        src: "images/Building2_ortho_hill.png",
         alt: "Building2 ortho hill",
         rel: "preload"
     },
     {
         building: 2,
         condition: "topo",
-        href: "https://ibb.co/CCqZyrg",
-        src: "https://i.ibb.co/mZmwKxk/Building2-topo.jpg",
+        href: "images/Building2_topo.png",
+        src: "images/Building2_topo.png",
         alt: "Building2 topo",
         rel: "preload"
     },
     {
         building: 2,
         condition: "topo_hill",
-        href: "https://ibb.co/7f3M3pm",
-        src: "https://i.ibb.co/cBWfW8n/Building2-topo-hill.jpg",
+        href: "images/Building2_topo_hill.png",
+        src: "images/Building2_topo_hill.png",
         alt: "Building2 topo hill",
         rel: "preload"
     },
@@ -94,32 +93,32 @@ const mapScenarios = [
     {
         building: 3,
         condition: "ortho",
-        href: "https://ibb.co/FbqWBFj0",
-        src: "https://i.ibb.co/d0JcQRzL/Building3-ortho.jpg",
+        href: "images/Building3_ortho.png",
+        src: "images/Building3_ortho.png",
         alt: "Building3 ortho",
         rel: "preload"
     },
     {
         building: 3,
         condition: "ortho_hill",
-        href: "https://ibb.co/YFrq7770",
-        src: "https://i.ibb.co/7d96JJJk/Building3-ortho-hill.jpg",
+        href: "images/Building3_ortho_hill.png",
+        src: "images/Building3_ortho_hill.png",
         alt: "Building3 ortho hill",
         rel: "preload"
     },
     {
         building: 3,
         condition: "topo",
-        href: "https://ibb.co/vxxk5Sk3",
-        src: "https://i.ibb.co/N66KhMK9/Building3-topo.jpg",
+        href: "images/Building3_topo.png",
+        src: "images/Building3_topo.png",
         alt: "Building3 topo",
         rel: "preload"
     },
     {
         building: 3,
         condition: "topo_hill",
-        href: "https://ibb.co/y3cYJZr",
-        src: "https://i.ibb.co/JhwyPG9/Building3-topo-hill.jpg",
+        href: "images/Building3_topo_hill.png",
+        src: "images/Building3_topo_hill.png",
         alt: "Building3 topo hill",
         rel: "preload"
     },
@@ -128,32 +127,32 @@ const mapScenarios = [
     {
         building: 4,
         condition: "ortho",
-        href: "https://ibb.co/zWhVGZWs",
-        src: "https://i.ibb.co/gbMZzJby/Building4-ortho.jpg",
+        href: "images/Building4_ortho.png",
+        src: "images/Building4_ortho.png",
         alt: "Building4 ortho",
         rel: "preload"
     },
     {
         building: 4,
         condition: "ortho_hill",
-        href: "https://ibb.co/mF8DyKbh",
-        src: "https://i.ibb.co/n8Cg1y6Q/Building4-ortho-hill.jpg",
+        href: "images/Building4_ortho_hill.png",
+        src: "images/Building4_ortho_hill.png",
         alt: "Building4 ortho hill",
         rel: "preload"
     },
     {
         building: 4,
         condition: "topo",
-        href: "https://ibb.co/jn3DPdw",
-        src: "https://i.ibb.co/s8sqdh1/Building4-topo.jpg",
+        href: "images/Building4_topo.png",
+        src: "images/Building4_topo.png",
         alt: "Building4 topo",
         rel: "preload"
     },
     {
         building: 4,
         condition: "topo_hill",
-        href: "https://ibb.co/wjYDnmQ",
-        src: "https://i.ibb.co/FCnGQTY/Building4-topo-hill.jpg",
+        href: "images/Building4_topo_hill.png",
+        src: "images/Building4_topo_hill.png",
         alt: "Building4 topo hill",
         rel: "preload"
     },
@@ -162,32 +161,32 @@ const mapScenarios = [
     {
         building: 5,
         condition: "ortho",
-        href: "https://ibb.co/k2WLFV56",
-        src: "https://i.ibb.co/Sw9kpD57/Building5-ortho.jpg",
+        href: "images/Building5_ortho.png",
+        src: "images/Building5_ortho.png",
         alt: "Building5 ortho",
         rel: "preload"
     },
     {
         building: 5,
         condition: "ortho_hill",
-        href: "https://ibb.co/SDhCnW8f",
-        src: "https://i.ibb.co/vC7nPgGX/Building5-ortho-hill.jpg",
+        href: "images/Building5_ortho_hill.png",
+        src: "images/Building5_ortho_hill.png",
         alt: "Building5 ortho hill",
         rel: "preload"
     },
     {
         building: 5,
         condition: "topo",
-        href: "https://ibb.co/Zz1nC8rZ",
-        src: "https://i.ibb.co/KxzMHqg1/Building5-topo.jpg",
+        href: "images/Building5_topo.png",
+        src: "images/Building5_topo.png",
         alt: "Building5 topo",
         rel: "preload"
     },
     {
         building: 5,
         condition: "topo_hill",
-        href: "https://ibb.co/gM6bDmNF",
-        src: "https://i.ibb.co/Y7b4tPmT/Building5-topo-hill.jpg",
+        href: "images/Building5_topo_hill.png",
+        src: "images/Building5_topo_hill.png",
         alt: "Building5 topo hill",
         rel: "preload"
     },
@@ -196,36 +195,37 @@ const mapScenarios = [
     {
         building: 6,
         condition: "ortho",
-        href: "https://ibb.co/kjj3J9B",
-        src: "https://i.ibb.co/snn5C6R/Building6-ortho.jpg",
+        href: "images/Building6_ortho.png",
+        src: "images/Building6_ortho.png",
         alt: "Building6 ortho",
         rel: "preload"
     },
     {
         building: 6,
         condition: "ortho_hill",
-        href: "https://ibb.co/W4zc6VHC",
-        src: "https://i.ibb.co/8Lxj0Ymk/Building6-ortho-hill.jpg",
+        href: "images/Building6_ortho_hill.png",
+        src: "images/Building6_ortho_hill.png",
         alt: "Building6 ortho hill",
         rel: "preload"
     },
     {
         building: 6,
         condition: "topo",
-        href: "https://ibb.co/39rGq546",
-        src: "https://i.ibb.co/rR7TSKF8/Building6-topo.jpg",
+        href: "images/Building6_topo.png",
+        src: "images/Building6_topo.png",
         alt: "Building6 topo",
         rel: "preload"
     },
     {
         building: 6,
         condition: "topo_hill",
-        href: "https://ibb.co/v6nZGqvh",
-        src: "https://i.ibb.co/mVW6wTF0/Building6-topo-hill.jpg",
+        href: "images/Building6_topo_hill.png",
+        src: "images/Building6_topo_hill.png",
         alt: "Building6 topo hill",
         rel: "preload"
     }
 ];
+
 
 //Fisher-Yates shuffle to randomize the order of the map scenarios (Or some other algorithm)
 
