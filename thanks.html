@@ -14,18 +14,89 @@
     <h1 id="thankYouHeader">Thank you for participating!</h1>
     <div id="thankYouPage">
         <h2>I appreciate your time and input.</h2>
-        <p>Your responses will help me improve the flood prediction prototype. 
-            If you have any feedback or questions, please feel free to reach out to me at jonathanerikjansson5@gmail.com</p>
-        <button id="returnButton" onclick="window.location.href='index.html'">Return to Introduction</button>
+        <h2>Before leaving, please take a moment to fill out this questionnaire about your experience with this prototype aswell as provide some general information about yourself.</h2>
+        <p>Your responses will help me improve the prototype and also understand how people with different backgrounds perceive flood exposure based on contextual information from the different scenarios. </p>
+        <p>If you have any feedback or questions, please feel free to reach out to me at jonathanerikjansson5@gmail.com</p>
     </div>
 
     <div id="questionnaireContainer">
-        <h2>Questionnaire</h2>
-        <p>Please take a moment to fill out this questionnaire about your experience with this flood prediction prototype.</p>
         
-        <textarea id="questionnaire" name="questionnaire" rows="10" cols="50" placeholder="Please provide your feedback here..."></textarea>
-            <br>
+        <h2>Questionnaire:</h2>
 
+        <p>What is your age?</p>
+        <input type="text" id="ageInput" name="age" placeholder="Enter your age">
+
+        <div class="questionnaireGroup">
+            <p>What is your gender?</p>
+            <input type="radio" id="genderMale" name="gender" value="male">
+            <label for="genderMale">Male</label>
+            <input type="radio" id="genderFemale" name="gender" value="female">
+            <label for="genderFemale">Female</label>
+            <input type="radio" id="genderOther" name="gender" value="other">
+            <label for="genderOther">Other</label>
+            <input type="radio" id="genderPreferNotToSay" name="gender" value="preferNotToSay">
+            <label for="genderPreferNotToSay">Prefer not to say</label>
+        </div>
+
+        <div class="questionnaireGroup">    
+            <p>What is your current level of education?</p>
+            <textarea id="UniversityProgramInput" name="UniversityProgram" rows="5" cols="50" placeholder="What program and school are you enrolled into and also which year are you currently in?"></textarea>
+        </div>
+
+        <div class="questionnaireGroup">
+            <p>Have you had any previous experience or are familiar with flood risk/exposure maps?</p>
+            <input type="radio" id="previousExperienceYes" name="previousExperience" value="yes">
+            <label for="previousExperienceYes">Yes</label>
+            <input type="radio" id="previousExperienceNo" name="previousExperience" value="no">
+            <label for="previousExperienceNo">No</label>
+            <input type="radio" id="previousExperiencePreferNotToSay" name="previousExperience" value="preferNotToSay">
+            <label for="previousExperiencePreferNotToSay">Prefer not to say</label>
+        </div>
+
+        <div class="questionnaireGroup">
+            <p>Is there any background information that was confusing in deciding whether a building is likely to flood or not?</p>
+            <textarea id="confusingInformationInput" name="confusingInformationInput" rows="5" cols="50" placeholder="This can be for any of the map scenarios..."></textarea>
+        </div>
+
+        <div class="questionnaireGroup">    
+            <p>Which features on the maps helped identify buildings that you though would flood?</p>
+            <input type="checkbox" id="FeaturesOnMap1" name="MapFeatures" value="Roads and streets">
+            <label for="FeaturesOnMap1">Roads and streets</label>
+            <input type="checkbox" id="FeaturesOnMap2" name="MapFeatures" value="Rivers and water bodies">
+            <label for="FeaturesOnMap2">Rivers and water bodies</label>
+            <input type="checkbox" id="FeaturesOnMap3" name="MapFeatures" value="Terrain and elevation characteristics">
+            <label for="FeaturesOnMap3">Terrain and elevation characteristics</label>
+            <input type="checkbox" id="FeaturesOnMap4" name="MapFeatures" value="Surrounding buildings">
+            <label for="FeaturesOnMap4">Surrounding buildings</label>
+            <input type="checkbox" id="FeaturesOnMap5" name="MapFeatures" value="Land use and land cover">
+            <label for="FeaturesOnMap5">Land use and land cover</label>
+            <input type="checkbox" id="FeaturesOnMap6" name="MapFeatures" value="Vegetation">
+            <label for="FeaturesOnMap6">Vegetation</label>
+            <input type="checkbox" id="FeaturesOnMap7" name="MapFeatures" value="Other">
+            <label for="FeaturesOnMap7">Other</label>
+            <input type="checkbox" id="FeaturesOnMap8" name="MapFeatures" value="None of the above">
+            <label for="FeaturesOnMap8">None of the above</label>
+        </div>
+
+        <div class="questionnaireGroup"> 
+            <p>Is the information on the maps sufficient to determine whether a building is likely to be flooded in the future?</p>
+            <textarea id="sufficientInfoFuture" name="SufficientInfo" rows="5" cols="50" placeholder="This can be for any information and map scenarios..."></textarea>
+
+        </div>
+
+        <div class="questionnaireGroup"> 
+            <p>What other features would you like to see on the maps to help determine whether a building is likely to flood or not?</p>
+            <textarea id="otherFeatures" name="SufficientInfo" rows="5" cols="50" placeholder="This can be for any information and map scenarios..."></textarea>
+        </div>
+
+        <div id="SubmitQuestionnaire">
+            <p id="SubmitText">Click to submit questionnaire answers:</p>
+
+            <div id="SubmitQuestionnaireContainer">
+                <button id="SubmitQuestionnareButton" onclick="questionnaireSubmit()">Submit</button>
+            </div>
+
+        </div>
 
 
     </div>

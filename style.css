@@ -4,24 +4,45 @@ html, body {
     background-color: grey;
 }
 
+
+p, ol, ul{
+    font-size: 20px;
+    text-align: left;
+    width: fit-content;
+    padding-left: 20px;
+    margin: 15px auto;
+}
+
+#introPage h2{
+    color: blue;
+}
+
 #title_header {
     color: blue;
     text-align: center;
     text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
-
 }
 
 #introHeader {
     color: blue;
     text-align: center;
     text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
-
+    margin-top: 40px;
 }
 
 #introPage {
     color: white;
     text-align: center;
     margin-top: 50px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+#introPage ol {
+    width: fit-content;
+    margin: 15px auto;
+    text-align: left;
+    padding-left: 20px;
 }
 
 #startButton {
@@ -119,30 +140,27 @@ html, body {
     align-items: flex-start;
     gap: 20%;
     margin-top: 30px;
-    transform: translateX(-60px);
-
 }
 
 
 #CommentText{
     text-align: center;
     color: blue;
-    transform: translateX(-5%);
+    transform: translateX(10%);
 }
 
 #CommentBox{
     width: 300px;
     height: 100px;
     resize: none;
-    transform: translateX(-5%);
-    
-
+    transform: translateX(35%);
 }
 
 #SubmitSection{
     text-align: center;
     margin-top: 30px;
-    transform: translateX(-20px);
+    transform: translateX(-45%);
+
 }
 
 #SubmitText{
@@ -152,12 +170,12 @@ html, body {
 #SubmitButtonContainer{
     display: flex;
     align-items: center;
-    transform: translateX(10px);
+    transform: translateX(38%);
 }
 
 #SubmitButton{
-    margin-left: 10px;
-    padding: 5px 10px;
+    padding: 10px 20px;
+    font-size: 16px;
     background-color: blue;
     color: white;
     border: none;
@@ -177,17 +195,48 @@ html, body {
     margin-top: 30px;
 }
 
-#returnButton {
+#questionnaireContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    text-align: center;
+    max-width: 770px;
+    margin: 15px auto;
+}
+
+#questionnaireGroup {
+    display: block;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#questionnaireContainer h2 {
+    color: blue;
+    text-align: center;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+
+#questionnaireContainer p {
+    color: blue;
+    text-align: center;
+}
+
+#SubmitQuestionnaireContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+#SubmitQuestionnareButton{
     padding: 10px 20px;
     font-size: 16px;
     background-color: blue;
     color: white;
     border: none;
     cursor: pointer;
-}
-
-#questionnaireContainer {
-    color: white;
-    text-align: center;
-    margin-top: 30px;
+    display: block;
+    margin: 15px auto;
 }

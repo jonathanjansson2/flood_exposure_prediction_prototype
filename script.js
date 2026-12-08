@@ -17,7 +17,16 @@ const app = initializeApp(firebaseConfig);
 const db = firestore.getFirestore(app);
 
 // Creates 1 unique document ID per participant session
-const userDocRef = firestore.doc(firestore.collection(db, "participants"));
+let userDocRef;
+
+//Here i need to make sure that the unique id can be updated after the scenarios, in other words, when the questionnaire is performed.
+if(document.getElementById("mapLocation")){
+    userDocRef = firestore.doc(firestore.collection(db, "participants"));
+    sessionStorage.setItem("participantID", userDocRef.id); //sessionStorage is temp memory on browser
+} else if(sessionStorage.getItem("participantID")){ //This is when we get to the questionnare, this will save the data from there to the current user
+    const savedID = sessionStorage.getItem("participantID");
+    userDocRef = firestore.doc(db, "participants", savedID);
+}
 
 
 const sbmtBtn = document.getElementById("startButton");
@@ -273,7 +282,7 @@ function nextMapScenario() {
     if (currentMapScenario < mapScenarios.length) {
         updateMapScenario();
     } else {
-        alert("You have reached the last map scenario. Thank you for participating in the study!");
+        alert("You have reached the last map scenario. Thank you for participating in the study and please respond to the questionnaire on the next page!");
         document.getElementById("SubmitButton").disabled = true;
 
         window.location.href = "thanks.html"; // Redirect to the thank you page
@@ -303,10 +312,6 @@ async function submitPrediction() {
     }
 
     const commentsInput = document.getElementById("CommentBox").value.trim();
-    if (!commentsInput) {
-        alert("Please provide comments before submitting.");
-        return;
-    }
 
 
     const timeSpentSeconds = (Date.now() - scenarioStartTime) / 1000; // Calculate the time spent on the current scenario
@@ -361,13 +366,53 @@ function randomizeMapScenarios(array) {
     }
 }
 
+async function questionnaireSubmit(){
+    if (!userDocRef){
+        alert("No Participant session found");
+        return;
+    }
+
+    const age = document.getElementById("ageInput").value.trim();
+    const education = document.getElementById("UniversityProgramInput").value.trim();
+    const confusingInfo = document.getElementById("confusingInformationInput").value.trim();
+    const sufficientInfo = document.getElementById("sufficientInfoFuture").value.trim();
+    const otherFeatures = document.getElementById("otherFeatures").value.trim();
 
 
+    const gender = document.querySelector('input[name="gender"]:checked')?.value || "";
+    const previousExperience = document.querySelector('input[name="previousExperience"]:checked')?.value || "";
 
+    const mapFeatures = Array.from(
+        document.querySelectorAll('input[name="MapFeatures"]:checked')
+    ).map(cb => cb.value);
 
+    try {
+        await firestore.setDoc(userDocRef, {
+            questionnaire: {
+                age: age,
+                gender: gender,
+                education: education,
+                previousExperience: previousExperience,
+                confusingInformation: confusingInfo,
+                helpfulMapFeatures: mapFeatures,
+                sufficientInfoFuture: sufficientInfo,
+                desiredOtherFeatures: otherFeatures,
+                submittedAt: new Date().toISOString()
+            }
+        }, { merge: true });
 
+        sessionStorage.removeItem("participantId");
+        sessionStorage.removeItem("hasConsented");
 
+        alert("Results saved!");
+        window.location.href = "index.html"; //back to start
 
+    } catch (error) {
+        console.error("Error submitting the questionnaire!", error);
+        alert("Something went wrong saving your answers. Please try again.");
+    }
+}
 
+window.questionnaireSubmit = questionnaireSubmit;
 
 
